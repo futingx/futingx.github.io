@@ -197,6 +197,14 @@ type: page
 | 182 | diverted             | /daɪˈvɜːrtɪd/       | 改道；改线（货物转运/改港）  |
 | 183 | redirected           | /ˌriːdəˈrektɪd/     | 改派；改向；重新定向         |
 | 184 | disregard            | /ˌdɪsrɪˈɡɑːrd/      | 忽视；不理会；不予考虑       |
+| 185 | floor balance stocks | /flɔːr ˈbæləns stɑːks/ | 实地库存余额；现场盘点库存 |
+| 186 | respective           | /rɪˈspektɪv/        | 各自的；分别的               |
+| 187 | exception            | /ɪkˈsepʃn/          | 例外；异常                   |
+| 188 | fleet                | /fliːt/             | 车队；船队                   |
+| 189 | hold off             | /hoʊld ɔːf/         | 推迟；暂缓；暂不             |
+| 190 | existing             | /ɪɡˈzɪstɪŋ/         | 现有的；既有的               |
+| 191 | generated            | /ˈdʒenəreɪtɪd/      | 生成的；产生的               |
+| 192 | to be advised        | /tuː biː ədˈvaɪzd/  | 待通知；待定（TBA）          |
 
 ---
 
