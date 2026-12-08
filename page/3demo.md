@@ -205,6 +205,41 @@ type: page
 | 190 | existing             | /ɪɡˈzɪstɪŋ/         | 现有的；既有的               |
 | 191 | generated            | /ˈdʒenəreɪtɪd/      | 生成的；产生的               |
 | 192 | to be advised        | /tuː biː ədˈvaɪzd/  | 待通知；待定（TBA）          |
+| 193 | malfunctioned        | /ˌmælˈfʌŋkʃnd/      | 故障；失灵                   |
+| 194 | temporarily          | /ˌtempəˈrerəli/     | 暂时；临时                   |
+| 195 | halted               | /ˈhɔːltɪd/          | 停止；中止                   |
+| 196 | molds                | /moʊldz/            | 模具；铸模                   |
+| 197 | please get this sorted out as a matter of urgency | /pliːz ɡet ðɪs ˈsɔːrtɪd aʊt æz ə ˈmætər əv ˈɜːrdʒənsi/ | 请将此作为紧急事项处理解决 |
+| 198 | expedite             | /ˈekspədaɪt/        | 加快；加速（加急办理）       |
+| 199 | raised               | /reɪzd/             | 提出；上调（提出问题/费用）  |
+| 200 | negotiate            | /nɪˈɡoʊʃieɪt/       | 协商；谈判                   |
+| 201 | standing             | /ˈstændɪŋ/          | 长期的；常设的               |
+| 202 | infringement         | /ɪnˈfrɪndʒmənt/     | 违规；侵权                   |
+| 203 | presence             | /ˈprezns/           | 在场；存在；到场             |
+| 204 | impounded            | /ɪmˈpaʊndɪd/        | 扣押；扣留（海关扣押）       |
+| 205 | expired              | /ɪkˈspaɪərd/        | 过期的；到期的               |
+| 206 | stated               | /ˈsteɪtɪd/          | 所述的；声明的               |
+| 207 | have been            | /hæv bɪn/           | 已经；一直                   |
+| 208 | reiterate            | /riˈɪtəreɪt/        | 重申；再次强调               |
+| 209 | deterrent            | /dɪˈtɜːrənt/        | 威慑；威慑物                 |
+| 210 | downward             | /ˈdaʊnwərd/         | 向下的；下降的               |
+| 211 | exclusive            | /ɪkˈskluːsɪv/       | 独家的；专有的               |
+| 212 | revert with          | /rɪˈvɜːrt wɪð/      | 回复（随附）                 |
+| 213 | subject line         | /ˈsʌbdʒɪkt laɪn/    | 主题行；邮件主题             |
+| 214 | outstanding          | /aʊtˈstændɪŋ/       | 未解决的；未付的             |
+| 215 | discrepancy          | /dɪˈskrepənsi/      | 差异；不符；出入             |
+| 216 | previously meant for | /ˈpriːviəsli ment fɔːr/ | 原本用于；先前计划用于   |
+| 217 | invoice checking     | /ˈɪnvɔɪs ˈtʃekɪŋ/   | 发票核对                     |
+| 218 | stuck                | /stʌk/              | 卡住；被困                   |
+| 219 | forward              | /ˈfɔːrwərd/         | 转发；运送；前进             |
+| 220 | convoy               | /ˈkɑːnvɔɪ/          | 车队；护航                   |
+| 221 | alerted              | /əˈlɜːrtɪd/         | 已提醒；已警觉               |
+| 222 | consignee            | /ˌkɑːnsaɪˈniː/      | 收货人                       |
+| 223 | hard copies          | /hɑːrd ˈkɑːpiz/     | 纸质副本；硬拷贝             |
+| 224 | loaded up            | /ˈloʊdɪd ʌp/        | 已装货；装载完毕             |
+| 225 | solve out            | /sɑːlv aʊt/         | 解决                         |
+| 226 | resumed              | /rɪˈzuːmd/          | 恢复；重新开始               |
+| 227 | anxious              | /ˈæŋkʃəs/           | 焦虑的；担心的               |
 
 ---
 
