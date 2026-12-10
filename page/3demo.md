@@ -240,6 +240,21 @@ type: page
 | 225 | solve out            | /sɑːlv aʊt/         | 解决                         |
 | 226 | resumed              | /rɪˈzuːmd/          | 恢复；重新开始               |
 | 227 | anxious              | /ˈæŋkʃəs/           | 焦虑的；担心的               |
+| 228 | proceed with         | /prəˈsiːd wɪð/      | 继续进行；着手               |
+| 229 | roll                 | /roʊl/              | 滚动；翻滚（roll-on/roll-off 滚装） |
+| 230 | accommodated         | /əˈkɑːmədeɪtɪd/     | 容纳；安排；已安排           |
+| 231 | pending              | /ˈpendɪŋ/           | 待定；未决；等待中           |
+| 232 | fed with             | /fed wɪð/           | 供给；提供给                 |
+| 233 | clamped              | /klæmpt/            | 夹紧；夹住（货物固定）       |
+| 234 | expective            | —                   | 疑为拼写错误（expecting / prospective） |
+| 235 | submitted            | /səbˈmɪtɪd/         | 已提交；已呈交               |
+| 236 | inquire              | /ɪnˈkwaɪər/         | 询问；查询                   |
+| 237 | corresponding        | /ˌkɔːrəˈspɑːndɪŋ/   | 相应的；对应的               |
+| 238 | private              | /ˈpraɪvət/          | 私人的；专用的（原 priviate） |
+| 239 | mechanics            | /məˈkænɪks/         | 机械；机械师；机制           |
+| 240 | forklift             | /ˈfɔːrklɪft/        | 叉车                         |
+| 241 | accommodate          | /əˈkɑːmədeɪt/       | 容纳；安排；适应             |
+| 242 | apply for            | /əˈplaɪ fɔːr/       | 申请（申请许可证）           |
 
 ---
 
