@@ -255,6 +255,12 @@ type: page
 | 240 | forklift             | /ˈfɔːrklɪft/        | 叉车                         |
 | 241 | accommodate          | /əˈkɑːmədeɪt/       | 容纳；安排；适应             |
 | 242 | apply for            | /əˈplaɪ fɔːr/       | 申请（申请许可证）           |
+| 243 | flatbeds             | /ˈflætbedz/         | 平板车；平板挂车             |
+| 244 | ramp                 | /ræmp/              | 坡道；跳板（装卸/滚装坡道）  |
+| 245 | dragged              | /dræɡd/             | 拖拽；拖行                   |
+| 246 | incident             | /ˈɪnsɪdənt/         | 事故；事件                   |
+| 247 | detention            | /dɪˈtenʃn/          | 滞期；扣留；滞留费（提箱后超期） |
+| 248 | accumulating         | /əˈkjuːmjəleɪtɪŋ/   | 累积；积聚（费用累积）       |
 
 ---
 
