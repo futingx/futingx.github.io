@@ -293,6 +293,17 @@ type: page
 | 279 | broken down | /ˈbroʊkən daʊn/ | 抛锚；故障（车辆抛锚）；分解 |
 | 280 | divert | /daɪˈvɜːrt/ | 改道；转运；转移 |
 | 281 | intend | /ɪnˈtend/ | 打算；计划 |
+| 282 | collect most | /kəˈlekt moʊst/ | 收集大部分（疑为听错） |
+| 283 | supplier inv reconciliation | /səˈplaɪər ɪnv ˌrekənsɪliˈeɪʃn/ | 供应商发票对账（inv = invoice） |
+| 284 | yet | /jet/ | 还；尚未；但是 |
+| 285 | process | /ˈprɑːses/ | 流程；处理 |
+| 286 | in a row | /ɪn ə roʊ/ | 连续；接连 |
+| 287 | delink | /ˌdiːˈlɪŋk/ | 脱钩；解除关联；分离 |
+| 288 | intervention | /ˌɪntərˈvenʃn/ | 干预；介入 |
+| 289 | has been rolled back | /hæz bɪn roʊld bæk/ | 已回滚；已撤销 |
+| 290 | late exits | /leɪt ˈeksɪts/ | 延迟出场；晚出场（车辆晚出场） |
+| 291 | petty cash | /ˈpeti kæʃ/ | 零用现金；备用金 |
+| 292 | penalty | /ˈpenəlti/ | 罚款；罚金 |
 
 ---
 
