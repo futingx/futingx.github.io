@@ -304,6 +304,30 @@ type: page
 | 290 | late exits | /leɪt ˈeksɪts/ | 延迟出场；晚出场（车辆晚出场） |
 | 291 | petty cash | /ˈpeti kæʃ/ | 零用现金；备用金 |
 | 292 | penalty | /ˈpenəlti/ | 罚款；罚金 |
+| 293 | reach him on | /riːtʃ hɪm ɑːn/ | 通过…联系他（reach him on the phone） |
+| 294 | arrested | /əˈrestɪd/ | 逮捕；扣留（原 arested） |
+| 295 | listed | /ˈlɪstɪd/ | 已列出的；已列明 |
+| 296 | got seals | /ɡɑːt siːlz/ | 拿到封条；取得铅封（集装箱封条） |
+| 297 | telex release B/L | /ˈteleks rɪˈliːs biː el/ | 电放提单（Telex Release Bill of Lading） |
+| 298 | regulations | /ˌreɡjuˈleɪʃnz/ | 法规；规章 |
+| 299 | head office | /hed ˈɑːfɪs/ | 总公司；总部 |
+| 300 | applicable | /əˈplɪkəbl/ | 适用的 |
+| 301 | cargo dues | /ˈkɑːrɡoʊ duːz/ | 货物费；港口货物港务费 |
+| 302 | forward to | /ˈfɔːrwərd tuː/ | 转发给；转交 |
+| 303 | accumulate | /əˈkjuːmjəleɪt/ | 累积；积聚 |
+| 304 | target rates | /ˈtɑːrɡɪt reɪts/ | 目标费率；目标运价 |
+| 305 | listed below | /ˈlɪstɪd bɪˈloʊ/ | 如下所列；列示如下 |
+| 306 | corridor | /ˈkɔːrɪdɔːr/ | 走廊；通道（运输走廊） |
+| 307 | relatively | /ˈrelətɪvli/ | 相对地；比较 |
+| 308 | therefore | /ˈðerfɔːr/ | 因此；所以 |
+| 309 | competitive | /kəmˈpetətɪv/ | 有竞争力的（原 competive） |
+| 310 | review | /rɪˈvjuː/ | 审查；复核；评审 |
+| 311 | mechanical fault | /məˈkænɪkl fɔːlt/ | 机械故障 |
+| 312 | as it stands | /æz ɪt stændz/ | 按现状；按目前情况（原 As it stand） |
+| 313 | major repairs | /ˈmeɪdʒər rɪˈperz/ | 大修 |
+| 314 | as we anticipate shipping a significant number | /æz wiː ænˈtɪsɪpeɪt ˈʃɪpɪŋ ə sɪɡˈnɪfɪkənt ˈnʌmbər/ | 由于我们预计将运输大量货物 |
+| 315 | reduction | /rɪˈdʌkʃn/ | 减少；降价；折扣 |
+| 316 | considerate | /kənˈsɪdərət/ | 体贴的；考虑周到的 |
 
 ---
 
