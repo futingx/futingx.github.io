@@ -328,6 +328,22 @@ type: page
 | 314 | as we anticipate shipping a significant number | /æz wiː ænˈtɪsɪpeɪt ˈʃɪpɪŋ ə sɪɡˈnɪfɪkənt ˈnʌmbər/ | 由于我们预计将运输大量货物 |
 | 315 | reduction | /rɪˈdʌkʃn/ | 减少；降价；折扣 |
 | 316 | considerate | /kənˈsɪdərət/ | 体贴的；考虑周到的 |
+| 317 | subject to confirmation | /ˈsʌbdʒɪkt tuː ˌkɑːnfərˈmeɪʃn/ | 以确认为准；待确认 |
+| 318 | congestion | /kənˈdʒestʃən/ | 拥堵；拥塞（港口拥堵） |
+| 319 | promptly | /ˈprɑːmptli/ | 及时；立即；迅速 |
+| 320 | round off | /raʊnd ɔːf/ | 取整；四舍五入；收尾 |
+| 321 | proceed on | /prəˈsiːd ɑːn/ | 继续；前往 |
+| 322 | anticipating | /ænˈtɪsɪpeɪtɪŋ/ | 预期；预计 |
+| 323 | holding movement of trucks | /ˈhoʊldɪŋ ˈmuːvmənt əv trʌks/ | 暂停卡车流动；扣住卡车移动 |
+| 324 | officer | /ˈɑːfɪsər/ | 官员；专员 |
+| 325 | supervisor | /ˈsuːpərvaɪzər/ | 主管；监督人 |
+| 326 | manage to | /ˈmænɪdʒ tuː/ | 设法做到；成功做到 |
+| 327 | rolled to | /roʊld tuː/ | 滚动到；转到（疑为听错） |
+| 328 | punctuality | /ˌpʌŋktʃuˈæləti/ | 准时性；守时 |
+| 329 | funeral | /ˈfjuːnərəl/ | 葬礼 |
+| 330 | can be arranged progressively / gradually | /kæn biː əˈreɪndʒd prəˈɡresɪvli / ˈɡrædʒuəli/ | 可以逐步/逐渐安排 |
+| 331 | fixed | /fɪkst/ | 固定的；已确定的 |
+| 332 | produce | /prəˈduːs/ | 出具；提供；生产 |
 
 ---
 
